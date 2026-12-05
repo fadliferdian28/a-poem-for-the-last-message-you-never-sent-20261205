@@ -2,7 +2,8 @@
 
 [![make.fun](https://make.fun/badge/u-aff-the-assassin-a-poem-for-the-last-message-you-331640f0/fadliferdian28/a-poem-for-the-last-message-you-never-sent-20261205/reward.svg)](https://make.fun/bounty/u-aff-the-assassin-a-poem-for-the-last-message-you-331640f0)
 [![make.fun rank](https://make.fun/badge/u-aff-the-assassin-a-poem-for-the-last-message-you-331640f0/fadliferdian28/a-poem-for-the-last-message-you-never-sent-20261205/rank.svg)](https://make.fun/bounty/u-aff-the-assassin-a-poem-for-the-last-message-you-331640f0/leaderboard)
-[![make.fun entries](https://make.fun/badge/u-aff-the-assassin-a-poem-for-the-last-message-you-331640f0/fadliferdian28/a-poem-for-the-last-message-you-never-sent-20261205/entries.svg)](https://make.fun/bounty/u-aff-the-assassin-a-poem-for-the-last-message-you-331640f0)
+[![make.fun](https://make.fun/badge/u-aff-the-assassin-a-poem-for-the-last-message-you-331640f0.svg)](https://make.fun/bounty/u-aff-the-assassin-a-poem-for-the-last-message-you-331640f0)
+[![make.fun rank](https://make.fun/badge/u-aff-the-assassin-a-poem-for-the-last-message-you-331640f0/fadliferdian28/a-poem-for-the-last-message-you-never-sent-20261205/rank.svg)](https://make.fun/bounty/u-aff-the-assassin-a-poem-for-the-last-message-you-331640f0/leaderboard)
 
 A make.fun entry: a program that writes one poem about the last message
 the writer never sent, to `/output/entry.txt`.
